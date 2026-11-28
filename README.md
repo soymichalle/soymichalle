@@ -2,8 +2,6 @@
 
 ### Systems Engineer | Software Developer | Creative Problem Solver
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=soymichalle&label=Profile views&color=0e75b6&style=flat" alt="soymichalle" /> </p>
-
 - 🔭 I'm currently working on **BoronVino – Full-Stack E-commerce Platform**
 
 - 🌱 I'm currently learning **Java, Spring Boot, backend development, and exploring new technologies to expand my skills.**
@@ -18,7 +16,7 @@
 
 - ⚡ Fun fact **I'm an engineer with an artist's soul! I love illustration, painting, reading, and crochet. I enjoy creating things both with code and with my hands.**
 
-- 👨‍💻 All of my projects are available at **[https://soymichalle.github.io/Portfolio-Michalle-Munoz/](https://soymichalle.github.io/Portfolio-Michalle-Munoz/)**
+- 👨‍💻 All of my projects are available at **[My Portfolio](https://soymichalle.github.io/Portfolio-Michalle-Munoz/)**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
